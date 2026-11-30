@@ -14,9 +14,6 @@ Sistema para control de inventario por lotes con fechas y vencimientos
 2. Descontar del lote que vence antes
 3. Stock nunca negativo
 
-#  Vistas del sistema (El sistema contemplados vistas): 
-- Empleado(usuario con rol vendedor/Admin) y Cliente(cliente registrado en la tabla vinculado las ventas)
-
 #  Flujo del sistema
 1. El cliente o empleado busca un producto.
 2. El sistema verifica el stock y la fecha de vencimiento en la tabla lotes.
