@@ -11,11 +11,35 @@
 <!-- LOGIN: lo primero que se ve -->
 <div id="login">
   <form id="f">
-    <h2>🩺 Farmacia – Iniciar sesión</h2>
-    <input id="u" placeholder="Usuario" autocomplete="username" required>
-    <input id="c" type="password" placeholder="Contraseña" autocomplete="current-password" required>
+    <svg class="lg-logo" viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M35 10h30v25h25v30H65v25H35V65H10V35h25z" fill="#0f5c8e"/>
+      <g transform="rotate(-40 50 50)">
+        <rect x="30" y="41" width="40" height="18" rx="9" fill="#fff"/>
+        <rect x="50" y="41" width="20" height="18" rx="9" fill="#bfe3f2"/>
+      </g>
+    </svg>
+
+    <h2><small>Bienvenido al</small>Sistema de Gestión de Farmacia</h2>
+
+    <div class="lg-field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4.4 0-8 2.2-8 5v3h16v-3c0-2.8-3.6-5-8-5z"/></svg>
+      <input id="u" placeholder="Usuario" autocomplete="username" required>
+    </div>
+
+    <div class="lg-field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h-1V6a5 5 0 0 0-10 0v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zM9 6a3 3 0 0 1 6 0v2H9V6z"/></svg>
+      <input id="c" type="password" placeholder="Contraseña" autocomplete="current-password" required>
+    </div>
+
     <div id="err"></div>
-    <button>Entrar</button>
+    <button>Iniciar sesión</button>
+
+    <!-- BORRAR ESTE BLOQUE ANTES DE ENTREGAR EL SISTEMA -->
+    <div id="demo">
+      <b>Usuarios de prueba</b>
+      admin / admin123<br>
+      vendedor1 / vendedor123
+    </div>
   </form>
 </div>
 

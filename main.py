@@ -10,7 +10,7 @@ from routers import categorias, producto, cliente, proveedor, usuario, venta, de
 from routers import respaldo as respaldo_router
 from servicios import respaldo
 
-import modelos  # registra todos los modelos
+import modelos  # Registra todos los modelos 
 
 Base.metadata.create_all(bind=engine)
 
@@ -25,7 +25,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="Sistema de Gestion Farmacéutica", lifespan=lifespan)
 
-# El frontend se sirve desde este mismo servidor, así que no hace falta abrir CORS a todo el mundo.
+# El frontend se sirve desde este mismo servidor
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://127.0.0.1:8000", "http://localhost:8000"],
